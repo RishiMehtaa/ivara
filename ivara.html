@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ivara Luxury Residences by OSHO Developers in Borivali West, Mumbai. Thoughtfully planned 2 BHK Vastu-compliant homes." />
   <title>Ivara Luxury Residences — Borivali West</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
@@ -11,10 +12,22 @@
 
   <!-- NAVBAR -->
   <nav id="navbar">
-    <div class="nav-logo">
+    <a href="#home" class="nav-logo" aria-label="Ivara Home">
       <img src="images/logo white.jpg" alt="Ivara Logo" />
-    </div>
-    <div class="nav-links">
+    </a>
+    <button
+      type="button"
+      class="nav-toggle"
+      id="navToggle"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="navLinks"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#elevation">Elevation</a>
       <a href="#highlights">Highlights</a>
@@ -22,11 +35,11 @@
       <a href="#floor-plans">Floor Plans</a>
       <a href="#specifications">Specifications</a>
       <a href="#location">Location</a>
-      <a href="Ivara__Brochure_V5.pdf" download="Ivara_Brochure.pdf" class="btn-brochure">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <a href="/download-brochure" download="Ivara_Brochure.pdf" class="btn-brochure" id="btnBrochure">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
         </svg>
-        Download Brochure
+        <span>Download Brochure</span>
       </a>
     </div>
   </nav>
@@ -35,17 +48,24 @@
   <section id="home">
     <div class="hero-bg" id="heroBg"></div>
     <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="hero-eyebrow">Borivali West, Mumbai</p>
-      <h1 class="hero-title">Where Luxury<br>Finds Its <em style="font-style:italic; color:#E8C9CC;">Home</em></h1>
-      <p class="hero-sub">A masterpiece crafted to reflect your aspirations and stature.<br>Luxurious, comfortable, serene and well connected.</p>
-      <div class="hero-stats">
-        <div class="hero-stat"><strong>2 BHK</strong><span>Luxury Apartments</span></div>
-        <div class="hero-stat"><strong>7</strong><span>Storey Tower</span></div>
-        <div class="hero-stat"><strong>100%</strong><span>Vastu Compliant</span></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Borivali West, Mumbai</p>
+        <h1 class="hero-title">Where Luxury<br>Finds Its <em>Home</em></h1>
+        <p class="hero-sub">A masterpiece crafted to reflect your aspirations and stature.<br>Luxurious, comfortable, serene and well connected.</p>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>2 BHK</strong><span>Luxury Apartments</span></div>
+          <div class="hero-stat"><strong>7</strong><span>Storey Tower</span></div>
+          <div class="hero-stat"><strong>100%</strong><span>Vastu Compliant</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-media-frame">
+          <img src="images/08.jpg" alt="Ivara Luxury Living Interior" decoding="async" />
+        </div>
       </div>
     </div>
-    <div class="hero-scroll">
+    <div class="hero-scroll" aria-hidden="true">
       <div class="scroll-line"></div>
       <span>Scroll</span>
     </div>
@@ -63,16 +83,17 @@
 
   <!-- ELEVATION -->
   <section id="elevation">
-    <div class="elevation-image-wrap reveal">
-      <img src="images/elevation.jpg" alt="Ivara Building Elevation" loading="lazy" />
+    <div class="elevation-visual reveal">
+      <div class="elevation-image-wrap">
+        <img src="images/elevation.jpg" alt="Ivara Building Elevation" loading="lazy" decoding="async" />
+      </div>
     </div>
     <div class="elevation-text">
-      <div class="big-letter reveal">E</div>
-      <p class="section-label reveal reveal-delay-1">Architecture</p>
+      <p class="section-label reveal">Architecture</p>
       <h2 class="section-title reveal reveal-delay-1">Extraordinary<br>Lifestyles for<br>Those Accustomed<br><em>to the Best</em></h2>
       <div class="divider reveal reveal-delay-2"></div>
       <p class="body-text reveal reveal-delay-2">Designed by Triarch Architects, Ivara is a 7-storey exclusive standalone tower in Borivali West. Its bold contemporary façade — clad in textured stone with large-format windows and a rooftop sky garden — stands apart from the ordinary.</p>
-      <p class="body-text reveal reveal-delay-3" style="margin-top: 16px;">Impeccably designed, every detail speaks of finesse and dedication to superior quality.</p>
+      <p class="body-text body-text-spaced reveal reveal-delay-3">Impeccably designed, every detail speaks of finesse and dedication to superior quality.</p>
     </div>
   </section>
 
@@ -85,46 +106,43 @@
     </div>
     <div class="highlights-grid">
       <div class="highlight-card reveal">
-        <img src="images/living-room.jpg" alt="Grand Living Room" loading="lazy" />
+        <img src="images/living-room.jpg" alt="Grand Living Room" loading="lazy" decoding="async" />
         <div class="highlight-overlay"></div>
         <div class="highlight-info">
-          <div class="highlight-letter">A</div>
           <div class="highlight-title">Grand Living Spaces</div>
           <div class="highlight-desc">Soaring double-height ceilings, bespoke chandeliers and Italian marble — a true centre-stage interior.</div>
         </div>
       </div>
       <div class="highlight-card reveal reveal-delay-1">
-        <img src="images/lobby.jpg" alt="Grand Lobby" loading="lazy" />
+        <img src="images/lobby.jpg" alt="Grand Lobby" loading="lazy" decoding="async" />
         <div class="highlight-overlay"></div>
         <div class="highlight-info">
-          <div class="highlight-letter">E</div>
           <div class="highlight-title">Pampering from Entry</div>
           <div class="highlight-desc">An elegantly designed grand entrance lobby welcomes you home with warmth and grandeur every day.</div>
         </div>
       </div>
       <div class="highlight-card reveal reveal-delay-2">
-        <img src="images/sky-garden.jpg" alt="Sky Garden" loading="lazy" />
+        <img src="images/sky-garden.jpg" alt="Sky Garden" loading="lazy" decoding="async" />
         <div class="highlight-overlay"></div>
         <div class="highlight-info">
-          <div class="highlight-letter">I</div>
           <div class="highlight-title">Sky Garden Terrace</div>
           <div class="highlight-desc">A sky-garden to mesmerise you — a lush rooftop oasis with panoramic city views that take your breath away.</div>
         </div>
       </div>
     </div>
-
-    <!-- 5 Reasons Strip -->
-    <div class="reasons-strip reveal">
-      <p class="reasons-label">5 Reasons to Move</p>
-      <div class="reasons-list">
-        <div class="reason-item"><span>Limited Luxury Apartments</span></div>
-        <div class="reason-item"><span>Grand Lifestyles</span></div>
-        <div class="reason-item"><span>Elite Neighbours</span></div>
-        <div class="reason-item"><span>Top-End Surroundings</span></div>
-        <div class="reason-item"><span>100% Vastu Compliant</span></div>
-      </div>
-    </div>
   </section>
+
+  <!-- 5 REASONS STRIP -->
+  <div class="reasons-strip reveal">
+    <p class="reasons-label">5 Reasons to Move</p>
+    <div class="reasons-list">
+      <div class="reason-item"><span>Limited Luxury Apartments</span></div>
+      <div class="reason-item"><span>Grand Lifestyles</span></div>
+      <div class="reason-item"><span>Elite Neighbours</span></div>
+      <div class="reason-item"><span>Top-End Surroundings</span></div>
+      <div class="reason-item"><span>100% Vastu Compliant</span></div>
+    </div>
+  </div>
 
   <!-- AMENITIES -->
   <section id="amenities">
@@ -135,52 +153,45 @@
       <p class="body-text">Every amenity at Ivara is curated for residents who expect nothing but the finest — from wellness to security.</p>
     </div>
     <div class="amenity-cards-grid">
-      <!-- Card 1: Gymnasium — using gym.jpg -->
       <div class="amenity-card reveal">
         <div class="amenity-card-img">
-          <img src="images/gym.jpg" alt="State-of-the-art Gymnasium" loading="lazy" />
+          <img src="images/gym.jpg" alt="State-of-the-art Gymnasium" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">State-of-the-art Gymnasium</div>
       </div>
-      <!-- Card 2: High Speed Elevator — placeholder -->
-      <div class="amenity-card reveal">
+      <div class="amenity-card reveal reveal-delay-1">
         <div class="amenity-card-img">
-          <img src="images/elevator.jpeg"alt="High Speed Elevator" loading="lazy" />
+          <img src="images/elevator.jpeg" alt="High Speed Elevator" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">High Speed Elevator</div>
       </div>
-      <!-- Card 3: Landscape Gardens — using sky-garden.jpg -->
-      <div class="amenity-card reveal">
+      <div class="amenity-card reveal reveal-delay-2">
         <div class="amenity-card-img">
-          <img src="images/sky-garden.jpg" alt="Landscape Gardens on the Terrace" loading="lazy" />
+          <img src="images/sky-garden.jpg" alt="Landscape Gardens on the Terrace" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">Landscape Gardens on the Terrace</div>
       </div>
-      <!-- Card 4: Grand Entrance Lobby — using lobby.jpg -->
-      <div class="amenity-card reveal reveal-delay-1">
+      <div class="amenity-card reveal reveal-delay-3">
         <div class="amenity-card-img">
-          <img src="images/lobby.jpg" alt="Grand Entrance Lobby" loading="lazy" />
+          <img src="images/lobby.jpg" alt="Grand Entrance Lobby" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">Grand Entrance Lobby</div>
       </div>
-      <!-- Card 5: Power Backup — placeholder -->
       <div class="amenity-card reveal">
         <div class="amenity-card-img">
-          <img src="images/grandlobby.jpeg" alt="Power Backup for Lifts &amp; Common Areas" loading="lazy" />
+          <img src="images/grandlobby.jpeg" alt="Power Backup for Lifts &amp; Common Areas" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">Power Backup for Lifts &amp; Common Areas</div>
       </div>
-      <!-- Card 6: Fire Fighting — placeholder -->
-      <div class="amenity-card reveal">
+      <div class="amenity-card reveal reveal-delay-1">
         <div class="amenity-card-img">
-          <img src="images/firefight.jpeg" alt="Advanced Fire Fighting Systems" loading="lazy" />
+          <img src="images/firefight.jpeg" alt="Advanced Fire Fighting Systems" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">Advanced Fire Fighting Systems</div>
       </div>
-      <!-- Card 7: CCTV — placeholder -->
-      <div class="amenity-card reveal">
+      <div class="amenity-card reveal reveal-delay-2">
         <div class="amenity-card-img">
-          <img src="images/cctv.jpeg" alt="CCTV in Common Areas" loading="lazy" />
+          <img src="images/cctv.jpeg" alt="CCTV in Common Areas" loading="lazy" decoding="async" />
         </div>
         <div class="amenity-card-label">CCTV in Common Areas</div>
       </div>
@@ -190,37 +201,118 @@
   <!-- FLOOR PLANS -->
   <section id="floor-plans">
     <p class="section-label reveal">Unit Plans</p>
-    <h2 class="section-title reveal reveal-delay-1">Thoughtfully<br>Planned <em style="color: var(--rose-mid);">Spaces</em></h2>
+    <h2 class="section-title reveal reveal-delay-1">Thoughtfully<br>Planned <em>Spaces</em></h2>
     <div class="divider reveal reveal-delay-2"></div>
     <p class="body-text reveal reveal-delay-2">Each 2 BHK apartment at Ivara is designed to maximise space, light, and flow — with layouts that adapt to how modern families actually live.</p>
-    <div class="plans-grid">
-      <div class="plan-card reveal">
-        <div class="plan-placeholder">
-          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1">
-            <rect x="3" y="3" width="18" height="18" rx="1"/>
-            <path d="M3 9h18M9 9v12M3 15h6"/>
-          </svg>
-          <p>Floor Plan Image Placeholder</p>
-        </div>
-        <div class="plan-meta">
-          <div class="plan-type">2 BHK — Type A</div>
-          <div class="plan-size">Carpet Area: To be updated</div>
-        </div>
+
+    <!-- SUBSECTION 1: CONFIGURATIONS -->
+    <div class="plans-subsection">
+      <div class="plans-subhead reveal">
+        <h3 class="plans-subhead-title">2 BHK <em>Configurations</em></h3>
+        <span class="plans-subhead-tag">4 Unit Layouts</span>
       </div>
-      <div class="plan-card reveal reveal-delay-1">
-        <div class="plan-placeholder">
-          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1">
-            <rect x="3" y="3" width="18" height="18" rx="1"/>
-            <path d="M3 9h18M9 9v12M3 15h6"/>
-          </svg>
-          <p>Floor Plan Image Placeholder</p>
+      <div class="plans-grid">
+        <div class="plan-card reveal">
+          <!-- Replace .plan-placeholder with <img src="images/..." alt="2 BHK Type A Floor Plan" /> -->
+          <div class="plan-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"/>
+              <path d="M3 9h18M9 9v12M3 15h6"/>
+            </svg>
+            <p>Configuration 1 — Image Placeholder</p>
+          </div>
+          <div class="plan-meta">
+            <div class="plan-type">2 BHK — Type A</div>
+            <div class="plan-size">Carpet Area: To be updated</div>
+          </div>
         </div>
-        <div class="plan-meta">
-          <div class="plan-type">2 BHK — Type B</div>
-          <div class="plan-size">Carpet Area: To be updated</div>
+
+        <div class="plan-card reveal reveal-delay-1">
+          <!-- Replace .plan-placeholder with <img src="images/..." alt="2 BHK Type B Floor Plan" /> -->
+          <div class="plan-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"/>
+              <path d="M3 9h18M9 9v12M3 15h6"/>
+            </svg>
+            <p>Configuration 2 — Image Placeholder</p>
+          </div>
+          <div class="plan-meta">
+            <div class="plan-type">2 BHK — Type B</div>
+            <div class="plan-size">Carpet Area: To be updated</div>
+          </div>
+        </div>
+
+        <div class="plan-card reveal">
+          <!-- Replace .plan-placeholder with <img src="images/..." alt="2 BHK Type C Floor Plan" /> -->
+          <div class="plan-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"/>
+              <path d="M3 9h18M9 9v12M3 15h6"/>
+            </svg>
+            <p>Configuration 3 — Image Placeholder</p>
+          </div>
+          <div class="plan-meta">
+            <div class="plan-type">2 BHK — Type C</div>
+            <div class="plan-size">Carpet Area: To be updated</div>
+          </div>
+        </div>
+
+        <div class="plan-card reveal reveal-delay-1">
+          <!-- Replace .plan-placeholder with <img src="images/..." alt="2 BHK Type D Floor Plan" /> -->
+          <div class="plan-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"/>
+              <path d="M3 9h18M9 9v12M3 15h6"/>
+            </svg>
+            <p>Configuration 4 — Image Placeholder</p>
+          </div>
+          <div class="plan-meta">
+            <div class="plan-type">2 BHK — Type D</div>
+            <div class="plan-size">Carpet Area: To be updated</div>
+          </div>
         </div>
       </div>
     </div>
+
+    <!-- SUBSECTION 2: FLOOR PLANS -->
+    <div class="plans-subsection">
+      <div class="plans-subhead reveal">
+        <h3 class="plans-subhead-title">Floor <em>Plans</em></h3>
+        <span class="plans-subhead-tag">6th &amp; 7th Floor</span>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card reveal">
+          <!-- Replace .plan-placeholder with <img src="images/..." alt="6th Floor Plan" /> -->
+          <div class="plan-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"/>
+              <path d="M3 9h18M9 9v12M3 15h6"/>
+            </svg>
+            <p>6th Floor Plan — Image Placeholder</p>
+          </div>
+          <div class="plan-meta">
+            <div class="plan-type">6th Floor Plan</div>
+            <div class="plan-size">Full Floor Residence Layout</div>
+          </div>
+        </div>
+
+        <div class="plan-card reveal reveal-delay-1">
+          <!-- Replace .plan-placeholder with <img src="images/..." alt="7th Floor Plan" /> -->
+          <div class="plan-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"/>
+              <path d="M3 9h18M9 9v12M3 15h6"/>
+            </svg>
+            <p>7th Floor Plan — Image Placeholder</p>
+          </div>
+          <div class="plan-meta">
+            <div class="plan-type">7th Floor Plan</div>
+            <div class="plan-size">Full Floor Residence Layout</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <p class="plan-note reveal">Floor plans are indicative and for representation purposes only. Actual dimensions may vary.</p>
   </section>
 
@@ -234,9 +326,8 @@
         <p class="body-text">Every material, every fitting, every finish at Ivara has been chosen with a single purpose — to give you a home that feels exceptional, every single day.</p>
       </div>
       <div class="specs-categories">
-        <!-- Structure -->
         <div class="spec-category reveal">
-          <div class="spec-cat-icon">
+          <div class="spec-cat-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 28V12L16 4l12 8v16"/><rect x="11" y="18" width="10" height="10"/><path d="M11 18v-4h10v4"/></svg>
           </div>
           <h3 class="spec-cat-title">Structure</h3>
@@ -245,9 +336,8 @@
             <li>Environment-friendly Construction</li>
           </ul>
         </div>
-        <!-- Safety & Security -->
         <div class="spec-category reveal reveal-delay-1">
-          <div class="spec-cat-icon">
+          <div class="spec-cat-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7l11-4z"/><path d="M11 16l3 3 7-7"/></svg>
           </div>
           <h3 class="spec-cat-title">Safety &amp; Security</h3>
@@ -257,9 +347,8 @@
             <li>Generator Back-up for Lifts &amp; Common Areas</li>
           </ul>
         </div>
-        <!-- Electrical -->
         <div class="spec-category reveal reveal-delay-2">
-          <div class="spec-cat-icon">
+          <div class="spec-cat-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M18 3l-8 14h8l-6 12"/><circle cx="16" cy="16" r="12"/></svg>
           </div>
           <h3 class="spec-cat-title">Electrical</h3>
@@ -268,9 +357,8 @@
             <li>Concealed Wiring in Copper Conductor</li>
           </ul>
         </div>
-        <!-- Walls & Flooring -->
-        <div class="spec-category reveal reveal-delay-1">
-          <div class="spec-cat-icon">
+        <div class="spec-category reveal">
+          <div class="spec-cat-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="4" width="10" height="10"/><rect x="18" y="4" width="10" height="10"/><rect x="4" y="18" width="10" height="10"/><rect x="18" y="18" width="10" height="10"/></svg>
           </div>
           <h3 class="spec-cat-title">Walls &amp; Flooring</h3>
@@ -281,9 +369,8 @@
             <li>Anti-Skid Ceramic Tiles in Bathrooms</li>
           </ul>
         </div>
-        <!-- Doors & Windows -->
-        <div class="spec-category reveal reveal-delay-2">
-          <div class="spec-cat-icon">
+        <div class="spec-category reveal reveal-delay-1">
+          <div class="spec-cat-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="3" width="20" height="28" rx="1"/><circle cx="22" cy="17" r="1.5"/><path d="M6 3h20M6 31h20"/></svg>
           </div>
           <h3 class="spec-cat-title">Doors &amp; Windows</h3>
@@ -292,9 +379,8 @@
             <li>Powder-Coated Aluminium Windows</li>
           </ul>
         </div>
-        <!-- Kitchen -->
-        <div class="spec-category reveal reveal-delay-3">
-          <div class="spec-cat-icon">
+        <div class="spec-category reveal reveal-delay-2">
+          <div class="spec-cat-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="10" width="24" height="16" rx="1"/><path d="M4 14h24M10 10V7a2 2 0 014 0v3M18 10V7a2 2 0 014 0v3"/><ellipse cx="16" cy="22" rx="4" ry="2"/></svg>
           </div>
           <h3 class="spec-cat-title">Kitchen</h3>
@@ -306,13 +392,16 @@
       </div>
     </div>
   </section>
+
+  <!-- LOCATION -->
   <section id="location">
     <div class="location-inner">
       <div>
         <div class="map-container reveal">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3767.123456789!2d72.85!3d19.22!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b73ea2de0001%3A0x1!2sShimpoli+Rd%2C+Babhai+Naka%2C+Borivali+West%2C+Mumbai%2C+Maharashtra+400092!5e0!3m2!1sen!2sin!4v1234567890"
-            allowfullscreen="" loading="lazy"
+            src="https://maps.google.com/maps?q=Shimpoli%20Road,%20Babhai%20Naka,%20Borivali%20West,%20Mumbai%20400092&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen=""
+            loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             title="Ivara Location Map">
           </iframe>
@@ -322,12 +411,14 @@
           <p>
             Ivara by OSHO Developers<br>
             Shimpoli Road, Babhai Naka<br>
-            Borivali West, Mumbai 400092<br><br>
-            <a href="mailto:sales@Ivara.com">sales@Ivara.com</a>&ensp;·&ensp;
-            <a href="tel:">+91 7400047833</a>&ensp;·&ensp;
-            <a href="http://Ivara.com">Ivara.com</a><br>
-            MahaRERA No.: PR1180002602748
+            Borivali West, Mumbai 400092
           </p>
+          <p class="address-links">
+            <a href="mailto:sales@ivara.com">sales@ivara.com</a>&ensp;·&ensp;
+            <a href="tel:+917400047833">+91 7400047833</a>&ensp;·&ensp;
+            <a href="https://ivara.com" target="_blank" rel="noopener noreferrer">ivara.com</a>
+          </p>
+          <p class="address-rera">MahaRERA No.: PR1180002602748</p>
         </div>
       </div>
       <div class="location-content">
@@ -336,19 +427,19 @@
         <div class="divider reveal reveal-delay-2"></div>
         <p class="body-text reveal reveal-delay-2">Perfectly situated on Shimpoli Road, Ivara connects you to everything that matters — metro, railway, schools, malls, hospitals — all within minutes.</p>
         <div class="distance-grid reveal reveal-delay-3">
-          <div class="dist-item"><span class="dist-name">Link Road</span><span class="dist-time">4 min*</span></div>
           <div class="dist-item"><span class="dist-name">Banks</span><span class="dist-time">2 min*</span></div>
+          <div class="dist-item"><span class="dist-name">Link Road</span><span class="dist-time">4 min*</span></div>
           <div class="dist-item"><span class="dist-name">Shimpoli Metro Stn.</span><span class="dist-time">4 min*</span></div>
           <div class="dist-item"><span class="dist-name">Schools &amp; Colleges</span><span class="dist-time">5 min*</span></div>
-          <div class="dist-item"><span class="dist-name">Borivali Railway Stn.</span><span class="dist-time">7 min*</span></div>
           <div class="dist-item"><span class="dist-name">Mall &amp; Entertainment</span><span class="dist-time">5 min*</span></div>
+          <div class="dist-item"><span class="dist-name">Hospitals</span><span class="dist-time">5 min*</span></div>
+          <div class="dist-item"><span class="dist-name">Borivali Railway Stn.</span><span class="dist-time">7 min*</span></div>
+          <div class="dist-item"><span class="dist-name">Gorai Creek</span><span class="dist-time">7 min*</span></div>
           <div class="dist-item"><span class="dist-name">Western Express Hwy.</span><span class="dist-time">10 min*</span></div>
           <div class="dist-item"><span class="dist-name">Business Hubs</span><span class="dist-time">10 min*</span></div>
-          <div class="dist-item"><span class="dist-name">Gorai Creek</span><span class="dist-time">7 min*</span></div>
-          <div class="dist-item"><span class="dist-name">Airports</span><span class="dist-time">40 min*</span></div>
-          <div class="dist-item"><span class="dist-name">Hospitals</span><span class="dist-time">5 min*</span></div>
+          <div class="dist-item dist-item-full"><span class="dist-name">Airports</span><span class="dist-time">40 min*</span></div>
         </div>
-        <p style="font-size: 11px; color: var(--silver); margin-top: 12px; letter-spacing: 0.05em;">* Approximate travel times</p>
+        <p class="dist-footnote">* Approximate travel times</p>
       </div>
     </div>
   </section>
@@ -359,20 +450,20 @@
       <div class="footer-brand">
         <strong>IVARA</strong>
         <span>Luxury Residences · Borivali West</span>
-        <p class="developed-by" style="margin-top: 16px;">Developed by <strong>OSHO Developers</strong></p>
+        <p class="developed-by">Developed by <strong>OSHO Developers</strong></p>
       </div>
       <div class="footer-contact">
         <p>
           Shimpoli Road, Babhai Naka<br>
           Borivali West, Mumbai 400092<br>
-          <a href="mailto:sales@Ivara.com">sales@Ivara.com</a><br>
-          +91 7400047833
+          <a href="mailto:sales@ivara.com">sales@ivara.com</a><br>
+          <a href="tel:+917400047833">+91 7400047833</a>
         </p>
-        <p class="footer-rera" style="margin-top: 12px;">MahaRERA No.: PR1180002602748</p>
+        <p class="footer-rera">MahaRERA No.: PR1180002602748</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2024 OSHO Developers. All rights reserved.</p>
+      <p>© 2026 OSHO Developers. All rights reserved.</p>
       <p class="footer-disclaimer">This brochure is purely conceptual and does not constitute a legal offering. Developers reserve the right to add, delete, alter or modify any part of the offering. Images shown are for representation purposes only.</p>
     </div>
   </footer>
@@ -383,6 +474,24 @@
     window.addEventListener('scroll', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 40);
     }, { passive: true });
+
+    // Mobile navigation toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinksWrap = document.getElementById('navLinks');
+    if (navToggle && navLinksWrap) {
+      navToggle.addEventListener('click', () => {
+        const isOpen = navLinksWrap.classList.toggle('open');
+        navToggle.classList.toggle('open', isOpen);
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+      navLinksWrap.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinksWrap.classList.remove('open');
+          navToggle.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
 
     // Hero bg zoom on load
     document.getElementById('heroBg').classList.add('loaded');
@@ -396,22 +505,63 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
     revealEls.forEach(el => observer.observe(el));
 
     // Active nav link highlight
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
     const activateLink = () => {
-      let current = '';
+      let current = 'home';
+      const scrollPos = window.scrollY + 140;
       sections.forEach(sec => {
-        if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+        if (scrollPos >= sec.offsetTop) current = sec.id;
       });
       navLinks.forEach(a => {
-        a.style.color = a.getAttribute('href') === '#' + current ? 'var(--charcoal)' : '';
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
       });
     };
     window.addEventListener('scroll', activateLink, { passive: true });
+    activateLink();
+
+    // Reliable PDF brochure download (verifies PDF bytes in authenticated context)
+    const brochureBtn = document.getElementById('btnBrochure');
+    if (brochureBtn) {
+      const labelSpan = brochureBtn.querySelector('span');
+      brochureBtn.addEventListener('click', async (e) => {
+        e.preventDefault();
+        if (brochureBtn.dataset.downloading === 'true') return;
+        brochureBtn.dataset.downloading = 'true';
+        if (labelSpan) labelSpan.textContent = 'Downloading...';
+        try {
+          const response = await fetch('/download-brochure', {
+            credentials: 'same-origin',
+            cache: 'no-store'
+          });
+          if (!response.ok) throw new Error('Download failed');
+          const buffer = await response.arrayBuffer();
+          const header = new TextDecoder().decode(new Uint8Array(buffer.slice(0, 4)));
+          if (header !== '%PDF') {
+            window.location.assign('/Ivara%20-%20Brochure%20V5.pdf');
+            return;
+          }
+          const blob = new Blob([buffer], { type: 'application/pdf' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'Ivara_Brochure.pdf';
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 10000);
+        } catch (_err) {
+          window.location.href = '/download-brochure';
+        } finally {
+          brochureBtn.dataset.downloading = 'false';
+          if (labelSpan) labelSpan.textContent = 'Download Brochure';
+        }
+      });
+    }
   </script>
 
 </body>
