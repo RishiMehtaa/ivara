@@ -8,10 +8,14 @@ const __dirname = path.dirname(__filename);
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 
-app.use(express.static(__dirname, { index: 'ivara.html' }));
+app.use(express.static(__dirname, { index: 'index.html' }));
 
 app.get('/', (_req, res) => {
-  res.sendFile(path.join(__dirname, 'ivara.html'));
+  res.sendFile(path.join(__dirname, 'index.html'));
+});
+
+app.get('/ivara.html', (_req, res) => {
+  res.redirect(301, '/');
 });
 
 app.get('/download-brochure', (_req, res) => {
